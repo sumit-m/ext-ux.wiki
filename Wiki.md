@@ -2,18 +2,16 @@
 
 ## Topics:
 
-Installation
-
 Extensions:
-* Login Dialog
-* Register Dialog
+* [Login Dialog](#logindialog)
+* [Register Dialog](#registerdialog)
 
 Plugins:
-* Hide Grouped Header
-* MsgBus
+* [Hide Grouped Header](#hidegroupedheader)
+* [MsgBus](#msgbus)
 
 
-### Login Dialog
+### Login Dialog <a name="logindialog"></a>
 _class: Ext.ux.form.LoginDialog_
 
 _xtype: logindialog_
@@ -110,7 +108,7 @@ Usage:
 
 The above example creates a Login Dialog panel, adds a Italian language config, and specifies the submit url for the formpanel.
 
-### Register Dialog
+### Register Dialog <a name="registerdialog"></a>
 _class: Ext.ux.form.RegisterDialog_
 
 _xtype: registerdialog_
@@ -201,3 +199,31 @@ Usage:
     });
 
 The above example creates a Register Dialog panel, adds a Italian language config, and specifies the submit url for the formpanel.
+
+### Hide Grouped Header <a name="hidegroupedheader"></a>
+_class: Ext.ux.grid.plugin.HideGroupedHeader_
+
+_alias: hidegroupedheader_
+
+Usage:
+
+    // Ext.grid.Grid (or derived class) config
+
+    plugins: {
+        hidegroupedheader: true
+    }
+
+### MsgBus <a name="msgbus"></a>
+_class: Ext.ux.plugin.MsgBus_
+
+_alias: msgbus_
+
+API: http://extjs.eu/ext-ux-msgbus-plugin/
+
+Usage:
+
+    // Component config
+
+    plugins: {
+        msgbus: true
+    }
