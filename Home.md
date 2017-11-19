@@ -28,7 +28,7 @@ LoginDialog extends Ext.Panel, so any panel config options can be used. Specific
     loginAction              // button
     formPanel                // formpanel
 
-The language config object localizes all strings in the extension, and can be used to provide additional languages. The user can switch between languages using the combo selections.
+The language config object localizes all strings in the extension, and can be used to provide additional languages. The user can switch between languages using language combo selection.
 
 The default language for the dialog can be specified by the **default** property
 
