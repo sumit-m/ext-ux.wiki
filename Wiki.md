@@ -18,7 +18,7 @@ _class: Ext.ux.form.LoginDialog_
 
 _xtype: logindialog_
 
-LoginDialog extends _Ext.Panel_, so any panel config options can be used. Specific to this extension are the following properties, which can be used to further configure the LoginDialog.
+LoginDialog extends _Ext.Panel_, so any panel config options can be used. Specific to this extension are the following properties, which can be used to further configure the Login Dialog.
 
     language                 // object
     headerPanel              // container
@@ -108,4 +108,96 @@ Usage:
         }
     });
 
-The above example creates a LoginDialog panel, adds a Italian language config, and specifies the submit url for the formpanel.
+The above example creates a Login Dialog panel, adds a Italian language config, and specifies the submit url for the formpanel.
+
+### Register Dialog
+_class: Ext.ux.form.RegisterDialog_
+
+_xtype: registerdialog_
+
+RegisterDialog extends _Ext.Panel_, so any panel config options can be used. Specific to this extension are the following properties, which can be used to further configure the Register Dialog.
+
+    language                 // object
+    headerPanel              // container
+    nameContainer            // containerfield
+    firstnameField           // textfield
+    lastnameField            // textfield
+    usernameField            // textfield
+    passwordField            // passwordfield
+    capsLockWarning          // label
+    emailField               // textfield
+    registerAction           // button
+    formPanel                // formpanel
+
+The language config object localizes all strings in the extension, and can be used to provide additional languages.
+
+The default language for the dialog can be specified by the **default** property
+
+Language config : **en-us**
+
+    {
+        default: 'en-us',
+        'en-us': {
+            description: 'English - United States',
+            title: 'Create account',
+            subtitle: 'or <a href=#>Sign in</a>',
+            status: '',
+            capslockwarning: '<span class="x-fa fa-warning">&nbsp;Caps Lock is On</span>',
+            waitmsg: 'Please wait...',
+            field: {
+                label: {
+                    name: 'Name',
+                    firstname: 'First',
+                    username: 'Username',
+                    password: 'Password',
+                    lastname: 'Last',
+                    email: 'Email'
+                }
+            },
+            button: {
+                text: {
+                    register: 'Submit'
+                }
+            }
+        }
+    }
+
+The other properties are standard Ext components and will accept config options for the specified components.
+
+Usage:
+
+    Ext.Viewport.add({
+        xtype: 'registerdialog',
+        zIndex: 1,
+        formPanel: {
+            url: '/users/add.json'
+        },
+        language: {
+            default: 'en-us',
+            'it': {
+                description: 'Italiano‬',
+                title: 'Crea un account',
+                subtitle: 'o <a href=#>Accedi</a>',
+                status: '',
+                capslockwarning: '<span class="x-fa fa-warning">&nbsp;Blocco maiuscole attivo</span>',
+                waitmsg: 'Attendere prego...',
+                field: {
+                    label: {
+                        name: 'Nome',
+                        firstname: 'Nome',
+                        lastname: 'Cognome',
+                        username: 'Nome utente',
+                        password: 'Password',
+                        email: 'Email'                            
+                    }
+                },
+                button: {
+                    text: {
+                        register: 'Invia'
+                    }
+                }
+            }
+        }
+    });
+
+The above example creates a Register Dialog panel, adds a Italian language config, and specifies the submit url for the formpanel.
