@@ -1,4 +1,4 @@
-# ExtJS 6.5 User Extensions - Wiki
+# ExtJS 6.5 User Extensions
 
 ## Topics:
 
