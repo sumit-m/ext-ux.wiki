@@ -14,9 +14,11 @@ Plugins:
 
 
 ### Login Dialog
+_class: Ext.ux.form.LoginDialog_
+
 _xtype: logindialog_
 
-LoginDialog extends Ext.Panel, so any panel config options can be used. Specific to this extension are the following properties, which can be used to further configure the LoginDialog.
+LoginDialog extends _Ext.Panel_, so any panel config options can be used. Specific to this extension are the following properties, which can be used to further configure the LoginDialog.
 
     language                 // object
     headerPanel              // container
