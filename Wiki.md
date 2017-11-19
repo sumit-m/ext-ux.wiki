@@ -39,6 +39,7 @@ Language config : **en-us**
     {
         default: 'en-us',
         'en-us': {
+            description: 'English - United States',
             title: 'Sign in',
             subtitle: 'or <a href=#>Create account</a>',
             status: '',
@@ -78,6 +79,7 @@ Usage:
         },
         language: {
             'it': {
+                description: 'Italiano‬',
                 title: 'Accedi',
                 subtitle: 'o <a href=#>Crea un account</a>',
                 status: '',
