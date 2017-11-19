@@ -108,6 +108,26 @@ Usage:
 
 The above example creates a Login Dialog panel, adds a Italian language config, and specifies the submit url for the formpanel.
 
+Server response:
+
+Failure (set field validation errors):
+
+    {
+        "success": false,
+        "errors": {
+            "field-username": "Username should be atleast 5 characters",
+            "field-password": "Wrong password. Try again."
+        },
+        "message": "Cannot log you in."
+    }
+
+Success:
+
+    {
+        "success": true,
+        "message": "Please wait, while we log you in..."
+    }
+
 ### Register Dialog <a name="registerdialog"></a>
 _class: Ext.ux.form.RegisterDialog_
 
@@ -199,6 +219,25 @@ Usage:
     });
 
 The above example creates a Register Dialog panel, adds a Italian language config, and specifies the submit url for the formpanel.
+
+Failure (set field validation errors):
+
+    {
+        "success": false,
+        "errors": {
+            "field-username": "Username should be atleast 5 characters",
+            "field-password": "Password should have atleast 1 special character"
+        },
+        "message": "Account cannot be created."
+    }
+
+Success:
+
+    {
+        "success": true,
+        "message": "Account created successfully."
+    }
+
 
 ### Hide Grouped Header <a name="hidegroupedheader"></a>
 _class: Ext.ux.grid.plugin.HideGroupedHeader_
