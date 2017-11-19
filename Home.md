@@ -203,7 +203,7 @@ The above example creates a Register Dialog panel, adds a Italian language confi
 ### Hide Grouped Header <a name="hidegroupedheader"></a>
 _class: Ext.ux.grid.plugin.HideGroupedHeader_
 
-_alias: hidegroupedheader_
+_alias: plugin.hidegroupedheader_
 
 Usage:
 
@@ -216,7 +216,7 @@ Usage:
 ### MsgBus <a name="msgbus"></a>
 _class: Ext.ux.plugin.MsgBus_
 
-_alias: msgbus_
+_alias: plugin.msgbus_
 
 API: http://extjs.eu/ext-ux-msgbus-plugin/
 
